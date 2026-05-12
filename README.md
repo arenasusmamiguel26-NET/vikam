@@ -7,8 +7,8 @@ miguel reyes
 miguel arenas
 samuel lopez
 ## ️ Tecnologías
-- **Frontend:** React  / HTML
-- **Backend:** Django / Laravel / Node.js
+- **Frontend:** flet  / HTML
+- **Backend:** Django// phyton / fastapi
 - **Base de datos:** MySQL / PostgreSQL
 ## 📌 Estado actual
 En construcción 🚧
